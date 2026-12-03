@@ -1871,9 +1871,9 @@ select.form-control option {
 /* Team */
 .team-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: minmax(260px, 420px);
+  justify-content: center;
   gap: 36px;
-  max-width: 860px;
   margin: 0 auto;
 }
 
